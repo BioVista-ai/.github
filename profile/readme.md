@@ -1,6 +1,6 @@
 ### Advanced Facial Recognition, Biometrics & Computer Vision
 
-Viante.ai develops advanced facial recognition technology, biometric algorithms, and intelligent computer vision solutions for businesses and organizations.
+Viante.tech develops advanced facial recognition technology, biometric algorithms, and intelligent computer vision solutions for businesses and organizations.
 
 We build scalable and customizable AI technologies designed to improve identity verification, security, access control, and operational efficiency across multiple industries.
 
@@ -48,7 +48,7 @@ Capabilities include:
 
 ## 🏆 NIST Recognition & Evaluation
 
-Viante.ai participates in the National Institute of Standards and Technology (NIST) Face Recognition Technology Evaluation (FRTE).
+Viante.tech participates in the National Institute of Standards and Technology (NIST) Face Recognition Technology Evaluation (FRTE).
 
 Our algorithms have published evaluation results in:
 
@@ -59,7 +59,7 @@ Explore our official NIST evaluation records:
 
 - [NIST FRTE 1:1 Results](https://pages.nist.gov/frvt/html/frvt11.html)
 - [NIST FRTE 1:N Results](https://pages.nist.gov/frvt/html/frvt1N.html)
-- [Viante.ai NIST Report Card](https://face.nist.gov/frte/reportcards/11/viante_003.html)
+- [Viante.tech NIST Report Card](https://face.nist.gov/frte/reportcards/11/viante_003.html)
 
 ---
 
@@ -85,10 +85,8 @@ Our technologies support scalable deployments for organizations with different o
 
 For business inquiries and technology partnerships, visit:
 
-**Website:** https://viante.ai/
-
-**Contact:** info@viante.ai
+**Website:** https://viante.tech/
 
 ---
 
-**Viante.ai — Advancing Biometrics. Empowering Intelligent Security.**
+**Viante — Advancing Biometrics. Empowering Intelligent Security.**
